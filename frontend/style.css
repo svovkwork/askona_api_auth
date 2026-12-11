@@ -1,0 +1,14 @@
+:root {font:16px/1.5 system-ui,sans-serif;color:#193e37;background:#edf3ef}
+* {box-sizing:border-box}
+main {max-width:48rem;margin:auto;padding:2rem 1rem}
+section {padding:1.5rem;background:white;border-radius:12px;margin:1rem 0}
+h1,h2 {font-family:Georgia,serif;margin:0 0 .75rem}
+nav {display:flex;flex-wrap:wrap;gap:.4rem}
+form,label {display:grid;gap:.4rem}
+form {gap:1rem;margin-top:1rem}
+input,button {font:inherit;border:1px solid #76968b;padding:.6rem .8rem;border-radius:5px}
+button {cursor:pointer;background:#235a4e;color:white}
+nav button[aria-pressed=false] {background:white;color:#235a4e}
+button:disabled {opacity:.65}
+small, .error {color:#ad2929}
+.success {color:#21733c}
